@@ -24,4 +24,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://solviaoficial.github.io/nilce-pereira-limpeza/sitemap.xml
+Sitemap: https://nilcelimpezaeorganizacaoderesidenci.vercel.app/sitemap.xml
